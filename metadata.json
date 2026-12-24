@@ -1,0 +1,6 @@
+{
+  "name": "Stockmate",
+  "description": "Ice cream retail stock management, batch expiry tracking, purchase orders, POS sales, reorder alerts, and full GST & margin reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
